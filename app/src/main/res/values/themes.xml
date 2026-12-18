@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Window theme for MainActivity. The UI itself is drawn by Jetpack Compose (see ui/Theme.kt);
+         this DayNight parent only controls the window background and system bars before Compose draws. -->
+    <style name="Theme.MarketPulse" parent="Theme.Material3.DayNight.NoActionBar" />
+</resources>
