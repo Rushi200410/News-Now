@@ -90,12 +90,12 @@ object LlmClient {
                     .put("temperature", 0.2)
                     // Gemini 2.5 counts hidden "thinking" tokens against the output limit, which
                     // can leave a short answer empty. This task needs no thinking.
-                    .put("thinkingConfig", JSONObject().put("thinkingBudget", 0))
+                    // .put("thinkingConfig", JSONObject().put("thinkingBudget", 0))
                     .put("maxOutputTokens", 1024)
             )
 
         val request = Request.Builder()
-            .url("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent")
+            .url("https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent")
             .header("x-goog-api-key", apiKey)
             .post(body.toString().toRequestBody(JSON))
             .build()
@@ -123,9 +123,9 @@ object LlmClient {
 
     private fun callGroq(apiKey: String, prompt: String): String {
         val body = JSONObject()
-            .put("model", "llama-3.3-70b-versatile")
+            .put("model", "openai/gpt-oss-120b")
             .put("temperature", 0.2)
-            .put("max_tokens", 300)
+            .put("max_tokens", 800)
             .put(
                 "messages",
                 JSONArray()

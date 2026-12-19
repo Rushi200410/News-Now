@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_green">#FF0B6E4F</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">MarketPulse 24/7</string>
+    <string name="notification_action_pause">Pause</string>
+    <string name="notification_action_resume">Resume</string>
+    <string name="notification_action_scan_now">Scan Now</string>
+    <string name="notification_channel_description">Persistent status of the 24/7 news monitor</string>
+    <string name="notification_channel_name">Market monitor status</string>
+    <string name="notification_starting">Starting…</string>
+    <style name="Theme.MarketPulse" parent="Theme.Material3.DayNight.NoActionBar"/>
+</resources>
