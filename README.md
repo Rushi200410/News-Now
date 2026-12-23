@@ -1,3 +1,22 @@
+# 1. Build a fresh APK
+.\gradlew.bat :app:assembleDebug
+
+# 2. Copy it to app-release.apk
+Copy-Item "app\build\outputs\apk\debug\app-debug.apk" -Destination "app-release.apk" -Force
+
+# 3. Overwrite the APK inside the existing v1.0.0 release
+gh release upload v1.0.0 "app-release.apk" --repo Rushi200410/PulseTrack --clobber
+
+
+Quick Shortcut for Small Fixes
+If you don't want to change the tag number (v1.0.0) and just want to silently replace the existing APK inside v1.0.0, run:
+`gh release upload v1.0.0 "build\app\outputs\flutter-apk\app-release.apk" --repo Rushi200410/Hisab-kitab --clobber`
+
+
+
+
+
+
 # MarketPulse 24/7
 
 Native Kotlin / Jetpack Compose Android app that polls financial RSS feeds (and BSE corporate
